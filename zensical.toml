@@ -1,0 +1,85 @@
+[project]
+site_name = "Stochastic Unification"
+site_url = "http://127.0.0.1:8000/documentation/"
+site_description = "欠阻尼随机微分方程与 Fokker–Planck 方程之间的符号对应。"
+site_author = "Stochastic Unification"
+copyright = "Phase 01 · 符号对应，而非数值求解"
+
+docs_dir = "docs"
+site_dir = "site"
+
+nav = [
+  { "概览" = "index.md" },
+  { "SDE → FPE" = "derivation.md" },
+  { "路径与作用量" = "path-and-actions.md" },
+  { "Monte Carlo 与矩" = "sampling-and-moments.md" },
+  { "模型约定" = "assumptions.md" },
+  { "构建与扩展" = "architecture.md" },
+  { "← 返回转换器" = "http://127.0.0.1:8000/" },
+]
+
+extra_css = [
+  "assets/katex/katex.min.css",
+  "stylesheets/extra.css",
+]
+
+extra_javascript = [
+  "assets/katex/katex.min.js",
+  "assets/katex/auto-render.min.js",
+  "javascripts/katex.js",
+]
+
+[project.theme]
+language = "zh"
+logo = "assets/logo.svg"
+font = false
+favicon = "assets/favicon.svg"
+features = [
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  "navigation.footer",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "content.code.copy",
+  "content.tooltips",
+  "toc.follow",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "切换配色"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "teal"
+accent = "teal"
+toggle.icon = "lucide/sun"
+toggle.name = "切换到深色模式"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "teal"
+accent = "teal"
+toggle.icon = "lucide/moon"
+toggle.name = "切换到浅色模式"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+toc.permalink = true
+pymdownx.arithmatex.generic = true
+pymdownx.details = {}
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.inlinehilite = {}
+pymdownx.superfences = {}
+pymdownx.tabbed.alternate_style = true
+pymdownx.tasklist.custom_checkbox = true
